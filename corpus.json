@@ -1,0 +1,482 @@
+[
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Музыканты",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga1-ls_3.htm",
+    "chars": 502,
+    "tokens": 218,
+    "length": 256,
+    "sha256": "0d202d10b9c4fdca1fddb67b02fff324f0e167197c2e65c09f762f4d30dfa88d"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Овцы и собаки",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga6-ls_18.htm",
+    "chars": 329,
+    "tokens": 150,
+    "length": 188,
+    "sha256": "ed402aa0af3e0fa3d266999bc93018dcbff30560391b30c30c09285b85c8c3f4"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Прохожие и собаки",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga2-ls_11.htm",
+    "chars": 598,
+    "tokens": 241,
+    "length": 279,
+    "sha256": "5bb15b8e3f702a4ab807d2a697c9355ac1731e5a2141d432e46a95b6cd1c568d"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Бочка",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga2-ls_7.htm",
+    "chars": 833,
+    "tokens": 334,
+    "length": 372,
+    "sha256": "25ad9bee94a1e1d3666132f16c4149bf33cc14d2c559ad83b545ac5aaa995851"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Тень и человек",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga5-ls_12.htm",
+    "chars": 520,
+    "tokens": 214,
+    "length": 252,
+    "sha256": "b68f1f3e61ff967f42a0d6502a42860fd7c2344fedbf60f7e92d27fe84c518e9"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Комар и пастух",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga5-ls_9.htm",
+    "chars": 458,
+    "tokens": 194,
+    "length": 232,
+    "sha256": "9b4bcd3bd4d2d2be8df23ac30d51115f2601baa6c0e8c685d9ade3ca5878b61d"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Заяц на ловле",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga2-ls_15.htm",
+    "chars": 534,
+    "tokens": 237,
+    "length": 275,
+    "sha256": "3c397750fca84e8ec1033a31df1da8bc0784b1595d80689b5e9cd41e5a4c4b46"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Бумажный змей",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga4-ls_4.htm",
+    "chars": 463,
+    "tokens": 198,
+    "length": 236,
+    "sha256": "6302f916cdb051c3e695a907f467cf1e2b2dfa42dff51fac0fdca028dcfe0b91"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Сокол и червяк",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga8-ls_8.htm",
+    "chars": 493,
+    "tokens": 216,
+    "length": 254,
+    "sha256": "2a0a560f28c184ac78d3eb59465374092156f2073188adbb6a6ab71dfecdbd8c"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Трудолюбивый медведь",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga6-ls_23.htm",
+    "chars": 526,
+    "tokens": 224,
+    "length": 262,
+    "sha256": "aba4298a3e5438ea64912d511620c8744842d26faabaeaaed57d2854ef6ddc4a"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Волк и пастухи",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga6-ls_1.htm",
+    "chars": 268,
+    "tokens": 119,
+    "length": 157,
+    "sha256": "c58bc31bf022df03698e80bcfbf7911a81aaa78435e55bf3caae4bae1d216fb5"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Две бочки",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga6-ls_5.htm",
+    "chars": 497,
+    "tokens": 210,
+    "length": 248,
+    "sha256": "539719a99d6aed3366fa33f22a078a05560f3555e8b01aa8ad47aaaab013e044"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Свинья под дубом",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga7-ls_7.htm",
+    "chars": 669,
+    "tokens": 295,
+    "length": 333,
+    "sha256": "8eae678504aa687b4bbd59855449e00b2390adf443c917bc0c65132ab878271c"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Туча",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga5-ls_20.htm",
+    "chars": 379,
+    "tokens": 156,
+    "length": 194,
+    "sha256": "5b0e784bb218d1d8387b655d06738eec80095483bb8f262fdfc96142b2720c3c"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Мышь и крыса",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga5-ls_2.htm",
+    "chars": 436,
+    "tokens": 191,
+    "length": 229,
+    "sha256": "b6d7a041b71e03cb44429f90ed9721f31419dfbfa1fc82efc463c02881186ab8"
+  },
+  {
+    "author": "krylov",
+    "split": "train",
+    "title": "Петух и жемчужное зерно",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga2-ls_18.htm",
+    "chars": 288,
+    "tokens": 125,
+    "length": 163,
+    "sha256": "cb391398cdddfddff2bf6977c739e36849419f5beabb9118b98ea1baa6f26200"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Кукушка и петух",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga9-ls_10.htm",
+    "chars": 699,
+    "tokens": 313,
+    "length": 351,
+    "sha256": "c7ca48bda6efc144769af80826b61f0ce799073f4a4af67ba1699b0c52b625a6"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Чиж и голубь",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga5-ls_3.htm",
+    "chars": 299,
+    "tokens": 138,
+    "length": 176,
+    "sha256": "89ffe8e45f9d40cab35a0f859de2ec0508088ac490013d3e29fe7b9bc25f31c3"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Тришкин кафтан",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga4-ls_8.htm",
+    "chars": 599,
+    "tokens": 247,
+    "length": 285,
+    "sha256": "723d928dbfe221fdb48e05bbb7367ca6d3deb7c7e6807c0f9e5300d02d7aa576"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Лисица и виноград",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga6-ls_17.htm",
+    "chars": 379,
+    "tokens": 167,
+    "length": 205,
+    "sha256": "a99e29bbfe452e35b3f62f254406bc76aff927659a7235de83f6a663ebf512b4"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Лебедь, щука и рак",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga4-ls_5.htm",
+    "chars": 408,
+    "tokens": 171,
+    "length": 209,
+    "sha256": "72a8985103665a3d6ec4c8822cdebf0b003ee792297e6d4fe9ab30c90256fcdf"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Лев и лисица",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga5-ls_17.htm",
+    "chars": 266,
+    "tokens": 112,
+    "length": 150,
+    "sha256": "9902031455fecab2e23e8c00ee558d8d9adddec26cda705816aba01f9524e410"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Мальчик и змея",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga6-ls_9.htm",
+    "chars": 292,
+    "tokens": 130,
+    "length": 168,
+    "sha256": "38347e028f59719da101a2f2f48446c4dcc47872918182a6764c4851f2da26d5"
+  },
+  {
+    "author": "krylov",
+    "split": "test",
+    "title": "Мартышка и очки",
+    "url": "https://ocr.krossw.ru/html/krylov/krylov-basni_kniga1-ls_17.htm",
+    "chars": 683,
+    "tokens": 280,
+    "length": 318,
+    "sha256": "f2284ce8f34d72b8f4fcf8145214fec4348b01cb3eaa418c9f2fd0667367f604"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Сокол и петух",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_173_173_Sokol_i_petuh.xml",
+    "chars": 557,
+    "tokens": 219,
+    "length": 257,
+    "sha256": "005bd643e0075a11457f0d07344cb2dc05a042d5c672c8952ba11f0ac9b7c720"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Ученый сын",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_123_123_Uchenyj_syn.xml",
+    "chars": 382,
+    "tokens": 150,
+    "length": 188,
+    "sha256": "ac3f3606b04ea358e0aa56690b18c1bf7d0fa35191e604d0d3b3f4ada6212f88"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Слепой и молоко",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_208_209_Slepoj_i_moloko.xml",
+    "chars": 608,
+    "tokens": 254,
+    "length": 292,
+    "sha256": "c2156a9bb041c3a2b7b1acbe5051f5d339f76a9f1490a4d6544b03c82d54eb82"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Лисий хвост",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_277_277_Lisij_hvost.xml",
+    "chars": 898,
+    "tokens": 321,
+    "length": 359,
+    "sha256": "f2b5c8427ce95a4895d1b77b5bd131dd28a62f50f48507243bc8df1252b2d970"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Теленок на льду",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_171_171_Telenok_na_ldu.xml",
+    "chars": 524,
+    "tokens": 211,
+    "length": 249,
+    "sha256": "7aacd9551129f27ff888981faa34489a01bd248fbf810e556dbb45073758b0c7"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Птицы в сети",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_243_243_Ptitsy_v_seti.xml",
+    "chars": 474,
+    "tokens": 193,
+    "length": 231,
+    "sha256": "59aa8b9ea7ff025a6122782e5581c83607ea77ea6e65780f857cff614cb8d710"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Комар и лев",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_211_211_Komar_i_lev.xml",
+    "chars": 558,
+    "tokens": 232,
+    "length": 270,
+    "sha256": "e40ef11d120d84833bd093915c9776df4e97dc220f9779eff66a3550343ff545"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Два товарища",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_269_270_Dva_tovarischa.xml",
+    "chars": 497,
+    "tokens": 197,
+    "length": 235,
+    "sha256": "d40d33dd6fddbfd2f4e61dc4c813c4e08bd448dc33c8d200f8fac024a8d3bdd2"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Волк и ягненок",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_274_274_Volk_i_jagnenok.xml",
+    "chars": 476,
+    "tokens": 207,
+    "length": 245,
+    "sha256": "7c29980d16825bf25486b0475ff663974f187aa0949831a3303312fd2fbb9c80"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Лошадь и хозяева",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_213_213_Loshad_i_hozjaeva.xml",
+    "chars": 579,
+    "tokens": 230,
+    "length": 268,
+    "sha256": "9729d1a2ce37aa0e360c9c47ba6b7fff3a46d1b54eee66334075d13c2caf0bfd"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Лисица и козел",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_152_152_Lisitsa_i_kozel.xml",
+    "chars": 304,
+    "tokens": 115,
+    "length": 153,
+    "sha256": "4a7aeb31bd3140ed1653b3df83f76b28dfce8e76bb57a2069ccbae4d0883dcdc"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Водяной и жемчужина",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_182_182_Vodjanoj_i_zhemchuzhina.xml",
+    "chars": 481,
+    "tokens": 201,
+    "length": 239,
+    "sha256": "f0df01ea014c02544397a55a4598ad46f2adad67577c06be9f04cd56f5c3a7e8"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Сова и заяц",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_155_155_Sova_i_zajats.xml",
+    "chars": 814,
+    "tokens": 309,
+    "length": 347,
+    "sha256": "7abe138ee13feb60992b645202a2da26c7e55b7550175c951a5b5b68d0df823e"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Муравей и голубка",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_105_105_Muravej_i_golubka.xml",
+    "chars": 363,
+    "tokens": 157,
+    "length": 195,
+    "sha256": "5c5de021493d5daae6a59dc36f5fffb509863b79d51d1ee97ae8734c2fc6cda4"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Олень",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_207_207_Olen.xml",
+    "chars": 472,
+    "tokens": 193,
+    "length": 231,
+    "sha256": "36e0ff2b5612ed0822bc93b5c4f9c525b70668c9292203e22e60ebab9e90432d"
+  },
+  {
+    "author": "tolstoy",
+    "split": "train",
+    "title": "Галка и голуби",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_112_112_Galka_i_golubi.xml",
+    "chars": 321,
+    "tokens": 125,
+    "length": 163,
+    "sha256": "9ede6670a57366236da7eb35d4d404cd796b39cf3e0c051ba06799eb30489ab5"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Дуб и орешник",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_271_272_Dub_i_oreshnik.xml",
+    "chars": 780,
+    "tokens": 316,
+    "length": 354,
+    "sha256": "647da6d3349045f5a502ff80ea15f371a2be56bbcce833edfc9b218a9cf669a3"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Журавль и аист",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_154_154_Zhuravl_i_aist.xml",
+    "chars": 327,
+    "tokens": 138,
+    "length": 176,
+    "sha256": "2d05cef60cb31649285cefb842ad3521cc574ac0400a1d4aa7ecc0a567ad92fb"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Топор и пила",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_225_225_Topor_i_pila.xml",
+    "chars": 717,
+    "tokens": 261,
+    "length": 299,
+    "sha256": "2a500602142c8031443de262c45410634d6eebc5c2f09cbe4ec91a3eff67f421"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Осел и лошадь",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_112_112_Osel_i_loshad.xml",
+    "chars": 389,
+    "tokens": 167,
+    "length": 205,
+    "sha256": "81f503bb487a6e09b1c49e959033b5ca0beb675be1a4e123aa129b9b1c650adf"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Кот и мыши",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_230_230_Kot_i_myshi.xml",
+    "chars": 438,
+    "tokens": 170,
+    "length": 208,
+    "sha256": "7e368a233e9e9aec8154bc98fa68014438f17269cdfd3ff50fdc8eb35d7e870a"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Дойная корова",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_118_119_Dojnaja_korova.xml",
+    "chars": 307,
+    "tokens": 110,
+    "length": 148,
+    "sha256": "57bbce3e266d0f2ce64993abb8f61939d090c7a5dc97fdd5b6cb4d56933bb247"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Волк в пыли",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_157_157_Volk_v_pyli.xml",
+    "chars": 313,
+    "tokens": 131,
+    "length": 169,
+    "sha256": "1345d6bb9a8e25ca568df2ee0581176653afef108406b00921ccce85237a1962"
+  },
+  {
+    "author": "tolstoy",
+    "split": "test",
+    "title": "Мужик и водяной",
+    "url": "https://raw.githubusercontent.com/tolstoydigital/TEI/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/azbuka/v21_304_304_Muzhik_i_vodjanoj.xml",
+    "chars": 752,
+    "tokens": 307,
+    "length": 345,
+    "sha256": "c0ad8ed26771916da5e0d97957630fd5e92fe7b3b64a14f506c6beec5e11ca12"
+  }
+]
